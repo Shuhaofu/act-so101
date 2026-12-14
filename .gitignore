@@ -1,0 +1,21 @@
+# Recorded datasets and training outputs are large; share them via Hugging Face instead
+data/
+outputs/
+wandb/
+*.rrd
+
+# Scratch camera test frames (curated copies live in assets/)
+camera_check/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Claude Code local settings
+.claude/settings.local.json
