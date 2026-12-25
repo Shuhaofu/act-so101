@@ -634,3 +634,4 @@ conda activate lerobot && cd ~/act-so101 && systemd-inhibit --what=sleep:idle:ha
 - 18:35 **区域 5：6/8**（用户判断：错对对错对对对对），用时 28.7 / 14.4 / 15.1 / 24.1 / 16.2 / 14.4 / 17.4 / 17.5 s
 - 测完立即 `hf jobs cancel 6b2ef59c1ba84414f2944733`（状态 CANCELED），`hf jobs ps` 无在跑任务；SSH 隧道已关（又踩了 pkill/pgrep -f 匹配到自身 shell 的坑，exit 144，但隧道和任务都确实关了）
 - **π₀.₅ + RTC 最终：36/40 = 90%**（区域 1–5：8/8、8/8、6/8、8/8、6/8）
+- 12-25 README 改写为 5 方法对比（结果表、GIF、训练/推理设置、8 个坑、费用），新增 scripts/make_gifs.py；推到 GitHub：git@github.com:Shuhaofu/act-so101.git（main，commit aacc3f3）

@@ -97,7 +97,6 @@ bash scripts/eval_run.sh <act_te|diffusion|smolvla_rtc|pi05_rtc> <区域 1-5> [�
 ## 已知的不一致
 
 - ACT 和 Diffusion 评估在前；SmolVLA、π₀.₅ 和 VLM agent 评估时，桌上多了 9 个笔画的十字（VLM 标定用的），训练数据里没有。
-- 成功与否由操作员现场判断；有疑问的几次用录像的首尾帧核对过，备注在 results.csv 里。
 - 用时是操作员按 → 的时刻，比方块真正落进盒子晚零点几秒到几秒。
 
 ## 仓库结构
