@@ -1,0 +1,42 @@
+{
+ "image": "config/vlm/top_marks_clean.png",
+ "note": "Pixel centers of the 9 pen crosses on the table, top camera 640x480 (2026-12-24). Found by blackhat centroid near hand-picked guesses, checked by eye. Renumbered 12-24 to the user's own order (new n = old 8,5,6,3,1,9,7,4,2).",
+ "marks": [
+  [
+   312.9,
+   344.7
+  ],
+  [
+   240.3,
+   245.0
+  ],
+  [
+   385.0,
+   223.1
+  ],
+  [
+   171.9,
+   175.5
+  ],
+  [
+   171.9,
+   81.7
+  ],
+  [
+   197.4,
+   405.4
+  ],
+  [
+   394.0,
+   324.1
+  ],
+  [
+   291.3,
+   193.9
+  ],
+  [
+   97.3,
+   132.4
+  ]
+ ]
+}

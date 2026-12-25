@@ -1,0 +1,36 @@
+{
+ "created": "2026-12-24 19:22",
+ "how": "g = H_touch(pixel) in mm (touch_calib.json, torque off); command xy = g + (c0 + c1*|g|)*u + t*perp, u = g/|g|; command z for 'tip on table' = z1*r + z0 (mm). Fitted to jog_calib.json (torque on, user-judged contact). Then add final_offset_mm to xy (12-24 cube test: tip was on average (+3.9,+6.2) mm off the cube; user stands at image-left side D, his 'left' = image up).",
+ "H_touch_pixel_to_xy_m": [
+  [
+   0.0012552711747522635,
+   -1.3146129279244462e-05,
+   -0.052586671561402155
+  ],
+  [
+   -0.0003084456994234815,
+   -0.0014720607583830383,
+   0.4544264053224341
+  ],
+  [
+   -0.0005447757533884361,
+   0.0018258846538578041,
+   1.0
+  ]
+ ],
+ "radial_c0_mm": -3.153,
+ "radial_c1": 0.049,
+ "tangential_mm": 0.584,
+ "table_z_cmd_mm": {
+  "slope": 0.01633887661695128,
+  "intercept": -9.9516383931517
+ },
+ "loo_err_mm": {
+  "median": 6.5,
+  "max": 14.0
+ },
+ "final_offset_mm": [
+  -3.9,
+  -6.2
+ ]
+}

@@ -21,16 +21,23 @@ GRIP_HOLD = (4, 32)  # gripper.pos in this range = closed on the object
 END_DIST_MAX = 100  # max sum |last - first| over the 5 arm joints (degrees)
 
 
-def check(actions: np.ndarray, fps: int) -> tuple[bool, float]:
+# Gripper thresholds depend on the object: the earphone case is held half-open (4-32),
+# the 1-inch red cube is held almost fully closed (~0-1) and released with a smaller opening.
+PRESETS = {"earcase": dict(open=33, hold=(4, 32)), "redcube": dict(open=10, hold=(-1, 8))}
+
+
+def check(actions: np.ndarray, fps: int, grip_open: float = None, grip_hold: tuple = None) -> tuple[bool, float]:
+    GRIP_OPEN_ = GRIP_OPEN if grip_open is None else grip_open
+    GRIP_HOLD_ = GRIP_HOLD if grip_hold is None else grip_hold
     grip = actions[:, 5]
     released = False
-    opened = np.where(grip > GRIP_OPEN)[0]
+    opened = np.where(grip > GRIP_OPEN_)[0]
     if len(opened):
         run = 0
         for t in range(opened[0], len(grip)):
-            run = run + 1 if GRIP_HOLD[0] < grip[t] < GRIP_HOLD[1] else 0
+            run = run + 1 if GRIP_HOLD_[0] < grip[t] < GRIP_HOLD_[1] else 0
             if run >= fps:  # held for 1 s
-                released = bool((grip[t:] > GRIP_OPEN).any())
+                released = bool((grip[t:] > GRIP_OPEN_).any())
                 break
     end_dist = float(np.abs(actions[-1, :5] - actions[0, :5]).sum())
     return released, end_dist
@@ -42,6 +49,7 @@ def main():
     p.add_argument("--root", default="data/so101_earcase")
     p.add_argument("--camera", default="observation.images.top")
     p.add_argument("--montage", default=None, help="save last frames of all episodes as one image")
+    p.add_argument("--object", choices=PRESETS, default="earcase", help="gripper thresholds preset")
     args = p.parse_args()
 
     ds = LeRobotDataset(args.repo_id, root=args.root)
@@ -53,7 +61,7 @@ def main():
     for e in range(ds.meta.total_episodes):
         ep = df[df.episode_index == e].sort_values("frame_index")
         actions = np.stack(ep["action"].values)
-        released, end_dist = check(actions, fps)
+        released, end_dist = check(actions, fps, PRESETS[args.object]["open"], PRESETS[args.object]["hold"])
         ok = released and end_dist < END_DIST_MAX
         if not ok:
             bad.append(e)

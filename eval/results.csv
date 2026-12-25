@@ -1,0 +1,244 @@
+method,region,trial,success,time_s,notes
+act_te,1,1,0,29.6,timeout; cube on table
+act_te,1,2,1,12.7,
+act_te,1,3,1,12.2,
+act_te,1,4,1,13.9,
+act_te,1,5,1,13.4,
+act_te,1,6,0,24.9,ended early by operator
+act_te,1,7,1,14.2,
+act_te,1,8,0,26.8,ended early by operator; cube on table near gripper
+act_te,2,1,1,14.4,
+act_te,2,2,1,12.5,
+act_te,2,3,1,20.1,
+act_te,2,4,1,11.7,
+act_te,2,5,0,29.9,timeout; cube on table
+act_te,2,6,1,20.1,
+act_te,2,7,1,13.1,
+act_te,2,8,1,13.0,
+act_te,3,1,0,29.6,timeout; repeated grasp attempts, misses cube
+act_te,3,2,0,29.9,timeout; repeated grasp attempts
+act_te,3,3,0,29.9,timeout; repeated grasp attempts
+act_te,3,4,0,29.8,timeout; repeated grasp attempts
+act_te,3,5,0,29.9,timeout; repeated grasp attempts
+act_te,3,6,0,29.8,timeout; repeated grasp attempts
+act_te,3,7,1,13.9,
+act_te,3,8,0,29.9,timeout; repeated grasp attempts
+act,3,1,0,30.0,ablation (no smoothing); timeout
+act,3,2,1,13.9,ablation; inferred success (ended early) - not verified by video
+act,3,3,0,30.0,ablation; timeout; session stopped after 3 trials
+act_te,4,1,0,29.6,timeout; cube knocked away from start spot
+act_te,4,2,1,13.4,
+act_te,4,3,0,29.9,timeout; cube knocked away
+act_te,4,4,1,14.2,
+act_te,4,5,0,29.8,timeout; cube knocked away
+act_te,4,6,1,16.0,
+act_te,4,7,0,29.9,timeout; cube knocked away
+act_te,4,8,0,29.8,timeout; cube knocked away
+act_te,5,1,0,29.6,timeout; cube still near start spot
+act_te,5,2,1,16.1,
+act_te,5,3,1,16.2,
+act_te,5,4,0,29.9,timeout
+act_te,5,5,0,29.8,timeout
+act_te,5,6,1,24.9,
+act_te,5,7,1,15.7,
+act_te,5,8,1,22.6,
+diffusion,1,1,1,15.8,
+diffusion,1,2,0,15.0,cube pushed off table
+diffusion,1,3,1,13.8,
+diffusion,1,4,1,20.6,
+diffusion,1,5,1,19.1,
+diffusion,1,6,1,21.1,
+diffusion,1,7,1,18.9,
+diffusion,1,8,0,25.6,cube not picked; stopped early
+diffusion,2,1,1,11.8,
+diffusion,2,2,1,15.1,
+diffusion,2,3,1,15.2,
+diffusion,2,4,0,25.6,cube not picked; stopped early
+diffusion,2,5,1,13.9,
+diffusion,2,6,1,14.0,
+diffusion,2,7,1,17.4,
+diffusion,2,8,1,17.2,
+diffusion,3,1,1,20.2,
+diffusion,3,2,1,13.9,
+diffusion,3,3,1,14.5,
+diffusion,3,4,1,14.8,
+diffusion,3,5,1,13.5,
+diffusion,3,6,1,13.5,
+diffusion,3,7,1,12.8,
+diffusion,3,8,1,18.8,
+diffusion,4,1,1,15.8,
+diffusion,4,2,1,13.4,
+diffusion,4,3,1,14.3,
+diffusion,4,4,1,14.7,
+diffusion,4,5,1,19.2,
+diffusion,4,6,1,15.9,
+diffusion,4,7,1,21.4,
+diffusion,4,8,1,17.2,
+diffusion,5,1,0,25.6,arm reached far region; cube not placed
+diffusion,5,2,0,25.8,arm reached far region; cube not placed
+diffusion,5,3,0,12.7,arm reached far region; cube not placed
+diffusion,5,4,0,25.8,arm reached far region; cube not placed
+diffusion,5,5,1,16.2,
+diffusion,5,6,1,15.0,
+diffusion,5,7,1,18.9,
+diffusion,5,8,0,21.6,arm reached far region; cube not placed
+vlm_v1,1,1,1,29.7,calls 7; release 29.7 s; vlm_agent/region1_1224_2201/trial_01.json
+vlm_v1_30s,1,1,1,29.7,"same trial, success only if released within 30 s"
+vlm_v1,1,2,1,28.3,calls 7; release 28.3 s; vlm_agent/region1_1224_2205/trial_02.json
+vlm_v1_30s,1,2,1,28.3,"same trial, success only if released within 30 s"
+vlm_v1,1,3,1,27.4,calls 6; release 27.4 s; vlm_agent/region1_1224_2205/trial_03.json
+vlm_v1_30s,1,3,1,27.4,"same trial, success only if released within 30 s"
+vlm_v1,1,4,1,25.4,calls 6; release 25.4 s; vlm_agent/region1_1224_2205/trial_04.json
+vlm_v1_30s,1,4,1,25.4,"same trial, success only if released within 30 s"
+vlm_v1,1,5,1,30.5,calls 7; release 30.5 s; vlm_agent/region1_1224_2205/trial_05.json
+vlm_v1_30s,1,5,0,30.5,"same trial, success only if released within 30 s"
+vlm_v1,1,6,1,54.6,calls 14; release 54.6 s; vlm_agent/region1_1224_2205/trial_06.json
+vlm_v1_30s,1,6,0,54.6,"same trial, success only if released within 30 s"
+vlm_v1,1,7,1,29.5,calls 6; release 29.5 s; vlm_agent/region1_1224_2205/trial_07.json
+vlm_v1_30s,1,7,1,29.5,"same trial, success only if released within 30 s"
+vlm_v1,1,8,1,27.4,calls 7; release 27.4 s; vlm_agent/region1_1224_2205/trial_08.json
+vlm_v1_30s,1,8,1,27.4,"same trial, success only if released within 30 s"
+vlm_v1,2,1,1,32.3,calls 7; release 32.3 s; vlm_agent/region2_1224_2215/trial_01.json
+vlm_v1_30s,2,1,0,32.3,"same trial, success only if released within 30 s"
+vlm_v1,2,2,1,26.2,calls 6; release 26.2 s; vlm_agent/region2_1224_2215/trial_02.json
+vlm_v1_30s,2,2,1,26.2,"same trial, success only if released within 30 s"
+vlm_v1,2,3,1,26.7,calls 6; release 26.7 s; vlm_agent/region2_1224_2215/trial_03.json
+vlm_v1_30s,2,3,1,26.7,"same trial, success only if released within 30 s"
+vlm_v1,2,4,1,27.3,calls 6; release 27.3 s; vlm_agent/region2_1224_2215/trial_04.json
+vlm_v1_30s,2,4,1,27.3,"same trial, success only if released within 30 s"
+vlm_v1,2,5,1,27.2,calls 6; release 27.2 s; vlm_agent/region2_1224_2215/trial_05.json
+vlm_v1_30s,2,5,1,27.2,"same trial, success only if released within 30 s"
+vlm_v1,2,6,1,27.6,calls 6; release 27.6 s; vlm_agent/region2_1224_2215/trial_06.json
+vlm_v1_30s,2,6,1,27.6,"same trial, success only if released within 30 s"
+vlm_v1,2,7,1,26.6,calls 6; release 26.6 s; vlm_agent/region2_1224_2215/trial_07.json
+vlm_v1_30s,2,7,1,26.6,"same trial, success only if released within 30 s"
+vlm_v1,2,8,1,29.6,calls 6; release 29.6 s; vlm_agent/region2_1224_2215/trial_08.json
+vlm_v1_30s,2,8,1,29.6,"same trial, success only if released within 30 s"
+vlm_v1,3,1,1,28.7,calls 7; release 28.7 s; vlm_agent/region3_1224_2224/trial_01.json
+vlm_v1_30s,3,1,1,28.7,"same trial, success only if released within 30 s"
+vlm_v1,3,2,1,26.6,calls 6; release 26.6 s; vlm_agent/region3_1224_2224/trial_02.json
+vlm_v1_30s,3,2,1,26.6,"same trial, success only if released within 30 s"
+vlm_v1,3,3,1,37.8,calls 9; release 37.8 s; vlm_agent/region3_1224_2224/trial_03.json
+vlm_v1_30s,3,3,0,37.8,"same trial, success only if released within 30 s"
+vlm_v1,3,4,1,25.1,calls 6; release 25.1 s; vlm_agent/region3_1224_2224/trial_04.json
+vlm_v1_30s,3,4,1,25.1,"same trial, success only if released within 30 s"
+vlm_v1,3,5,1,30.5,calls 7; release 30.5 s; vlm_agent/region3_1224_2224/trial_05.json
+vlm_v1_30s,3,5,0,30.5,"same trial, success only if released within 30 s"
+vlm_v1,3,6,1,38.6,calls 9; release 38.6 s; vlm_agent/region3_1224_2224/trial_06.json
+vlm_v1_30s,3,6,0,38.6,"same trial, success only if released within 30 s"
+vlm_v1,3,7,1,35.5,calls 9; release 35.5 s; vlm_agent/region3_1224_2224/trial_07.json
+vlm_v1_30s,3,7,0,35.5,"same trial, success only if released within 30 s"
+vlm_v1,3,8,1,38.6,calls 10; release 38.6 s; vlm_agent/region3_1224_2224/trial_08.json
+vlm_v1_30s,3,8,0,38.6,"same trial, success only if released within 30 s"
+vlm_v1,4,1,1,115.4,calls 23; release 115.4 s; vlm_agent/region4_1224_2237/trial_01.json
+vlm_v1_30s,4,1,0,115.4,"same trial, success only if released within 30 s"
+vlm_v1,4,2,0,107.1,calls 23; release None s; vlm_agent/region4_1224_2237/trial_02.json
+vlm_v1_30s,4,2,0,107.1,"same trial, success only if released within 30 s"
+vlm_v1,4,3,0,75.8,calls 15; release None s; vlm_agent/region4_1224_2237/trial_03.json
+vlm_v1_30s,4,3,0,75.8,"same trial, success only if released within 30 s"
+vlm_v1,4,4,1,82.5,calls 19; release 82.5 s; vlm_agent/region4_1224_2237/trial_04.json
+vlm_v1_30s,4,4,0,82.5,"same trial, success only if released within 30 s"
+vlm_v1,4,5,0,83.1,calls 23; release None s; vlm_agent/region4_1224_2237/trial_05.json
+vlm_v1_30s,4,5,0,83.1,"same trial, success only if released within 30 s"
+vlm_v1,4,6,1,64.7,calls 12; release 64.7 s; vlm_agent/region4_1224_2237/trial_06.json
+vlm_v1_30s,4,6,0,64.7,"same trial, success only if released within 30 s"
+vlm_v1,4,7,0,39.1,calls 8; release None s; vlm_agent/region4_1224_2237/trial_07.json
+vlm_v1_30s,4,7,0,39.1,"same trial, success only if released within 30 s"
+vlm_v1,4,8,0,120.1,calls 24; release None s; vlm_agent/region4_1224_2237/trial_08.json
+vlm_v1_30s,4,8,0,120.1,"same trial, success only if released within 30 s"
+vlm_v1,5,1,1,30.5,calls 7; release 30.5 s; vlm_agent/region5_1224_2344/trial_01.json
+vlm_v1_30s,5,1,0,30.5,"same trial, success only if released within 30 s"
+vlm_v1,5,2,1,26.0,calls 6; release 26.0 s; vlm_agent/region5_1224_2344/trial_02.json
+vlm_v1_30s,5,2,1,26.0,"same trial, success only if released within 30 s"
+vlm_v1,5,3,1,30.3,calls 7; release 30.3 s; vlm_agent/region5_1224_2354/trial_03.json
+vlm_v1_30s,5,3,0,30.3,"same trial, success only if released within 30 s"
+vlm_v1,5,4,1,30.3,calls 7; release 30.3 s; vlm_agent/region5_1224_2354/trial_04.json
+vlm_v1_30s,5,4,0,30.3,"same trial, success only if released within 30 s"
+vlm_v1,5,5,1,26.6,calls 6; release 26.6 s; vlm_agent/region5_1224_2354/trial_05.json
+vlm_v1_30s,5,5,1,26.6,"same trial, success only if released within 30 s"
+vlm_v1,5,6,1,28.9,calls 7; release 28.9 s; vlm_agent/region5_1224_2354/trial_06.json
+vlm_v1_30s,5,6,1,28.9,"same trial, success only if released within 30 s"
+vlm_v1,5,7,1,28.3,calls 6; release 28.3 s; vlm_agent/region5_1224_2354/trial_07.json
+vlm_v1_30s,5,7,1,28.3,"same trial, success only if released within 30 s"
+vlm_v1,5,8,1,25.6,calls 6; release 25.6 s; vlm_agent/region5_1224_2354/trial_08.json
+vlm_v1_30s,5,8,1,25.6,"same trial, success only if released within 30 s"
+smolvla_rtc,1,1,1,20.6,
+smolvla_rtc,1,2,1,21.5,
+smolvla_rtc,1,3,1,18.0,
+smolvla_rtc,1,4,1,17.9,
+smolvla_rtc,1,5,1,15.2,
+smolvla_rtc,1,6,1,21.1,
+smolvla_rtc,1,7,1,15.4,
+smolvla_rtc,1,8,1,25.3,
+smolvla_rtc,2,1,0,27.7,cube not grasped (video check)
+smolvla_rtc,2,2,1,12.7,
+smolvla_rtc,2,3,1,17.3,
+smolvla_rtc,2,4,1,17.4,
+smolvla_rtc,2,5,1,18.8,
+smolvla_rtc,2,6,0,19.5,cube not grasped (video check)
+smolvla_rtc,2,7,0,19.4,cube not grasped (video check); run r2_b
+smolvla_rtc,2,8,1,20.9,run r2_c (video check)
+smolvla_rtc,3,1,1,16.5,
+smolvla_rtc,3,2,1,25.4,
+smolvla_rtc,3,3,1,14.4,
+smolvla_rtc,3,4,0,19.9,cube held near box but not placed in (video check)
+smolvla_rtc,3,5,1,13.3,
+smolvla_rtc,3,6,1,13.9,
+smolvla_rtc,3,7,1,16.2,
+smolvla_rtc,3,8,1,23.8,
+smolvla_rtc,4,1,1,20.6,
+smolvla_rtc,4,2,1,14.7,
+smolvla_rtc,4,3,1,14.9,
+smolvla_rtc,4,4,1,16.4,
+smolvla_rtc,4,5,1,15.3,
+smolvla_rtc,4,6,1,13.9,
+smolvla_rtc,4,7,1,14.9,
+smolvla_rtc,4,8,1,24.2,
+smolvla_rtc,5,1,0,25.1,"arm never reached the cube (user observed; top view looks close due to perspective); region stopped early by user after 3"
+smolvla_rtc,5,2,0,17.3,"arm never reached the cube (user observed; top view looks close due to perspective); region stopped early by user after 3"
+smolvla_rtc,5,3,0,21.5,"arm never reached the cube (user observed; top view looks close due to perspective); region stopped early by user after 3"
+smolvla_rtc,5,4,0,30.0,NOT RUN - counted as failure by user decision after 0/3
+smolvla_rtc,5,5,0,30.0,NOT RUN - counted as failure by user decision after 0/3
+smolvla_rtc,5,6,0,30.0,NOT RUN - counted as failure by user decision after 0/3
+smolvla_rtc,5,7,0,30.0,NOT RUN - counted as failure by user decision after 0/3
+smolvla_rtc,5,8,0,30.0,NOT RUN - counted as failure by user decision after 0/3
+pi05_rtc,1,1,1,16.4,
+pi05_rtc,1,2,1,14.3,
+pi05_rtc,1,3,1,16.7,
+pi05_rtc,1,4,1,13.3,
+pi05_rtc,1,5,1,19.9,
+pi05_rtc,1,6,1,12.8,
+pi05_rtc,1,7,1,17.9,
+pi05_rtc,1,8,1,15.3,
+pi05_rtc,2,1,1,15.8,
+pi05_rtc,2,2,1,12.4,run r2_b
+pi05_rtc,2,3,1,13.5,run r2_b
+pi05_rtc,2,4,1,14.8,run r2_b
+pi05_rtc,2,5,1,12.1,run r2_b
+pi05_rtc,2,6,1,14.9,run r2_b
+pi05_rtc,2,7,1,13.0,run r2_b
+pi05_rtc,2,8,1,21.0,run r2_b
+pi05_rtc,3,1,1,14.8,
+pi05_rtc,3,2,1,11.7,run r3_b
+pi05_rtc,3,3,1,12.7,run r3_b
+pi05_rtc,3,4,1,17.7,run r3_c
+pi05_rtc,3,5,0,29.1,"30 s up with cube still in gripper, not in box (video check; user confirmed); run r3_c"
+pi05_rtc,3,6,1,18.5,run r3_c
+pi05_rtc,3,7,0,29.1,cube left on table (video check); run r3_c
+pi05_rtc,3,8,1,16.8,run r3_c
+pi05_rtc,4,1,1,21.2,
+pi05_rtc,4,2,1,13.9,
+pi05_rtc,4,3,1,13.0,
+pi05_rtc,4,4,1,15.3,
+pi05_rtc,4,5,1,18.5,
+pi05_rtc,4,6,1,14.3,
+pi05_rtc,4,7,1,14.2,
+pi05_rtc,4,8,1,13.0,
+pi05_rtc,5,1,0,28.7,
+pi05_rtc,5,2,1,14.4,
+pi05_rtc,5,3,1,15.1,
+pi05_rtc,5,4,0,24.1,
+pi05_rtc,5,5,1,16.2,
+pi05_rtc,5,6,1,14.4,
+pi05_rtc,5,7,1,17.4,
+pi05_rtc,5,8,1,17.5,
