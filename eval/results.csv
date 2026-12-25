@@ -170,18 +170,18 @@ smolvla_rtc,1,5,1,15.2,
 smolvla_rtc,1,6,1,21.1,
 smolvla_rtc,1,7,1,15.4,
 smolvla_rtc,1,8,1,25.3,
-smolvla_rtc,2,1,0,27.7,cube not grasped (video check)
+smolvla_rtc,2,1,0,27.7,cube not grasped
 smolvla_rtc,2,2,1,12.7,
 smolvla_rtc,2,3,1,17.3,
 smolvla_rtc,2,4,1,17.4,
 smolvla_rtc,2,5,1,18.8,
-smolvla_rtc,2,6,0,19.5,cube not grasped (video check)
-smolvla_rtc,2,7,0,19.4,cube not grasped (video check); run r2_b
-smolvla_rtc,2,8,1,20.9,run r2_c (video check)
+smolvla_rtc,2,6,0,19.5,cube not grasped
+smolvla_rtc,2,7,0,19.4,cube not grasped; run r2_b
+smolvla_rtc,2,8,1,20.9,run r2_c
 smolvla_rtc,3,1,1,16.5,
 smolvla_rtc,3,2,1,25.4,
 smolvla_rtc,3,3,1,14.4,
-smolvla_rtc,3,4,0,19.9,cube held near box but not placed in (video check)
+smolvla_rtc,3,4,0,19.9,cube held near box but not placed in
 smolvla_rtc,3,5,1,13.3,
 smolvla_rtc,3,6,1,13.9,
 smolvla_rtc,3,7,1,16.2,
@@ -194,9 +194,9 @@ smolvla_rtc,4,5,1,15.3,
 smolvla_rtc,4,6,1,13.9,
 smolvla_rtc,4,7,1,14.9,
 smolvla_rtc,4,8,1,24.2,
-smolvla_rtc,5,1,0,25.1,"arm never reached the cube (user observed; top view looks close due to perspective); region stopped early by user after 3"
-smolvla_rtc,5,2,0,17.3,"arm never reached the cube (user observed; top view looks close due to perspective); region stopped early by user after 3"
-smolvla_rtc,5,3,0,21.5,"arm never reached the cube (user observed; top view looks close due to perspective); region stopped early by user after 3"
+smolvla_rtc,5,1,0,25.1,"arm never reached the cube; region stopped early by user after 3"
+smolvla_rtc,5,2,0,17.3,"arm never reached the cube; region stopped early by user after 3"
+smolvla_rtc,5,3,0,21.5,"arm never reached the cube; region stopped early by user after 3"
 smolvla_rtc,5,4,0,30.0,NOT RUN - counted as failure by user decision after 0/3
 smolvla_rtc,5,5,0,30.0,NOT RUN - counted as failure by user decision after 0/3
 smolvla_rtc,5,6,0,30.0,NOT RUN - counted as failure by user decision after 0/3
@@ -222,9 +222,9 @@ pi05_rtc,3,1,1,14.8,
 pi05_rtc,3,2,1,11.7,run r3_b
 pi05_rtc,3,3,1,12.7,run r3_b
 pi05_rtc,3,4,1,17.7,run r3_c
-pi05_rtc,3,5,0,29.1,"30 s up with cube still in gripper, not in box (video check; user confirmed); run r3_c"
+pi05_rtc,3,5,0,29.1,"30 s up with cube still in gripper, not in box; run r3_c"
 pi05_rtc,3,6,1,18.5,run r3_c
-pi05_rtc,3,7,0,29.1,cube left on table (video check); run r3_c
+pi05_rtc,3,7,0,29.1,cube left on table; run r3_c
 pi05_rtc,3,8,1,16.8,run r3_c
 pi05_rtc,4,1,1,21.2,
 pi05_rtc,4,2,1,13.9,
