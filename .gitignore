@@ -19,3 +19,6 @@ __pycache__/
 
 # Claude Code local settings
 .claude/settings.local.json
+
+# private work log, kept local only
+NOTES.md

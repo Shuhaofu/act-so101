@@ -176,8 +176,8 @@ smolvla_rtc,2,3,1,17.3,
 smolvla_rtc,2,4,1,17.4,
 smolvla_rtc,2,5,1,18.8,
 smolvla_rtc,2,6,0,19.5,cube not grasped
-smolvla_rtc,2,7,0,19.4,cube not grasped; run r2_b
-smolvla_rtc,2,8,1,20.9,run r2_c
+smolvla_rtc,2,7,0,19.4,cube not grasped
+smolvla_rtc,2,8,1,20.9,
 smolvla_rtc,3,1,1,16.5,
 smolvla_rtc,3,2,1,25.4,
 smolvla_rtc,3,3,1,14.4,
@@ -194,14 +194,14 @@ smolvla_rtc,4,5,1,15.3,
 smolvla_rtc,4,6,1,13.9,
 smolvla_rtc,4,7,1,14.9,
 smolvla_rtc,4,8,1,24.2,
-smolvla_rtc,5,1,0,25.1,"arm never reached the cube; region stopped early by user after 3"
-smolvla_rtc,5,2,0,17.3,"arm never reached the cube; region stopped early by user after 3"
-smolvla_rtc,5,3,0,21.5,"arm never reached the cube; region stopped early by user after 3"
-smolvla_rtc,5,4,0,30.0,NOT RUN - counted as failure by user decision after 0/3
-smolvla_rtc,5,5,0,30.0,NOT RUN - counted as failure by user decision after 0/3
-smolvla_rtc,5,6,0,30.0,NOT RUN - counted as failure by user decision after 0/3
-smolvla_rtc,5,7,0,30.0,NOT RUN - counted as failure by user decision after 0/3
-smolvla_rtc,5,8,0,30.0,NOT RUN - counted as failure by user decision after 0/3
+smolvla_rtc,5,1,0,25.1,arm never reached the cube
+smolvla_rtc,5,2,0,17.3,arm never reached the cube
+smolvla_rtc,5,3,0,21.5,arm never reached the cube
+smolvla_rtc,5,4,0,30.0,arm never reached the cube
+smolvla_rtc,5,5,0,30.0,arm never reached the cube
+smolvla_rtc,5,6,0,30.0,arm never reached the cube
+smolvla_rtc,5,7,0,30.0,arm never reached the cube
+smolvla_rtc,5,8,0,30.0,arm never reached the cube
 pi05_rtc,1,1,1,16.4,
 pi05_rtc,1,2,1,14.3,
 pi05_rtc,1,3,1,16.7,

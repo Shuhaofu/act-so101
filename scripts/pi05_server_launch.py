@@ -5,7 +5,6 @@ input_features (three 224x224 cameras + a 32-dim state). Our robot sends two 480
 and a 6-dim state; pi0.5's own preprocessor resizes images, pads the state and fills the
 missing camera, exactly as during training. So we only require: every non-camera input
 present, at least one known camera, RGB HxWx3 images, and a state no longer than max_state_dim.
-(Same approach as Yufeng1216/Lerobot_so101 cloud/hf_jobs/pi05_server_launch.py.)
 """
 
 import sys

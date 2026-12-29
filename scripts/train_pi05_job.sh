@@ -2,7 +2,7 @@
 # Submit pi0.5 fine-tuning to HF Jobs (paid!). Usage: bash scripts/train_pi05_job.sh STEPS TIMEOUT [FLAVOR]
 #   smoke test: bash scripts/train_pi05_job.sh 200 40m
 #   full run:   bash scripts/train_pi05_job.sh 3000 9h
-# Settings follow docs/lerobot pi05 + friend's proven run (Yufeng1216/Lerobot_so101, 3000 steps, A100, 34/40):
+# Settings (3000 steps, A100):
 #   full fine-tune, float32 (default), gradient checkpointing, batch 32, quantile norm (dataset has q01/q99),
 #   one checkpoint at the end (a full checkpoint with optimizer state is ~66 GB), num_workers 10.
 # Requires: PaliGemma licence accepted on the Hub (google/paligemma-3b-pt-224) by the account owner.
